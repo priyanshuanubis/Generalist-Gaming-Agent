@@ -1,0 +1,9 @@
+# Kaggle competition dataset (contains Chromium binaries, .debs, .whl, and game assets)
+Data/
+
+# Local test/scratch outputs
+working/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
